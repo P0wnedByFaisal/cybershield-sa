@@ -6,6 +6,10 @@ CyberShield SA helps students, families and other community members recognize co
 
 ## Try the project
 
+**[Open the live website](https://p0wnedbyfaisal.github.io/cybershield-sa/)** — browser tools, no installation required.
+
+For local development:
+
 - Clone or download this public repository.
 - Open a local HTTP server from the repository root: `python3 -m http.server 8000`.
 - Navigate to `http://localhost:8000`.

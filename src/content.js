@@ -26,7 +26,7 @@ export const signals = {
   repeated: ['توجد أحرف أو مقاطع مكررة.', 'Repeated characters or segments are present.']
 };
 export const lessons = [
-  { title: ['التصيّد الإلكتروني','Phishing'], detail: ['تحقق من المرسل عبر تطبيق أو موقع رسمي مستقل. لا تضغط على رابط مشبوه ولا تفتح المرفقات المتوقعة بشكل غير معتاد.','Verify the sender through an independent official app or website. Avoid suspicious links and unexpected attachments.'], source: 'cisa', icon: '✉' },
+  { title: ['التصيّد الإلكتروني','Phishing'], detail: ['تحقق من المرسل عبر تطبيق أو موقع رسمي مستقل. لا تضغط على رابط مشبوه ولا تفتح المرفقات غير المتوقعة.','Verify the sender through an independent official app or website. Avoid suspicious links and unexpected attachments.'], source: 'cisa', icon: '✉' },
   { title: ['كلمات المرور','Passwords'], detail: ['استخدم كلمات مرور طويلة وفريدة لكل حساب، واحفظها في مدير كلمات مرور موثوق.','Use long, unique passwords for each account and store them in a trusted password manager.'], source: 'cisa', icon: '⌘' },
   { title: ['التحقق متعدد العوامل','Multi-factor authentication'], detail: ['فعّل التحقق متعدد العوامل، ولا تشارك رمز التحقق مع أي شخص يطلبه.','Enable multifactor authentication and never share verification codes with someone who requests them.'], source: 'cisa', icon: '◈' },
   { title: ['التحديث والنسخ الاحتياطي','Updates and backups'], detail: ['فعّل التحديثات التلقائية من المصادر الموثوقة واحتفظ بنسخ احتياطية دورية يمكنك استعادتها.','Enable automatic updates from trusted sources and maintain recoverable backups.'], source: 'ncaCampaign', icon: '↻' }
