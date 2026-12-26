@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CyberShield SA — أدوات ووعي سيبراني مجاني بالعربية والإنجليزية.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CyberShield SA | حماية رقمية للجميع</title>
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">تخطي إلى المحتوى</a>
+<header>
+  <div class="header-inner">
+    <a class="brand" href="#main" aria-label="CyberShield SA"><span class="mark" aria-hidden="true">✓</span><span dir="ltr">CyberShield<span class="sa"> SA</span></span></a>
+    <nav aria-label="Navigation">
+      <a href="#tools" data-en="Tools">الأدوات</a>
+      <a href="#learn" data-en="Learn">تعلّم</a>
+      <a href="#response" data-en="Incident help">مساعدة عند الاختراق</a>
+    </nav>
+    <button id="lang" class="language" type="button" lang="en">English</button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow" data-en="FREE COMMUNITY CYBERSECURITY TOOLKIT">أدوات مجانية للأمن السيبراني المجتمعي</p>
+      <h1 data-en="Stay one step ahead of digital scams.">كن خطوة أمام<br>الاحتيال الرقمي.</h1>
+      <p class="intro" data-en="Understand suspicious links, recognize scam messages, and build safer digital habits — with private tools that run on your device.">تعرّف على الروابط والرسائل المشبوهة، وابنِ عادات رقمية أكثر أمانًا باستخدام أدوات تعمل محليًا على جهازك.</p>
+      <div class="hero-actions">
+        <a class="primary" href="#tools" data-en="Explore the tools">ابدأ الفحص</a>
+        <a class="secondary" href="#response" data-en="I need incident help">تعرضت للاحتيال؟</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="panel-top"><span class="live-dot"></span><span data-en="PRIVATE BY DESIGN">خصوصيتك أولًا</span></div>
+      <h2 data-en="Check without opening.">افحص بدون ما تفتح الرابط.</h2>
+      <div class="sample" dir="ltr"><span>https://</span> example.invalid /verify</div>
+      <p data-en="Our tools examine text only. They do not contact suspicious websites, upload input, or require an account.">الأدوات تحلل النص فقط. ما تتصل بالمواقع المشبوهة، ولا ترفع مدخلاتك، ولا تتطلب حسابًا.</p>
+      <div class="panel-bottom"><span>✓</span><span data-en="Open source · No tracking">مفتوح المصدر · بلا تتبع</span></div>
+    </div>
+  </section>
+  <section id="tools" class="section">
+    <div class="section-head"><div><p class="eyebrow" data-en="SAFETY TOOLS">أدوات الحماية</p><h2 data-en="Check before you trust">تحقّق قبل ما تثق</h2></div><p data-en="Educational indicators, not a guarantee of safety.">مؤشرات توعوية، وليست ضمانًا للأمان.</p></div>
+    <div class="tools">
+      <article class="tool" id="link-tool">
+        <span class="tool-icon" aria-hidden="true">↗</span>
+        <h3 data-en="Link inspector">فحص الروابط</h3>
+        <p data-en="Inspect the hostname, protocol and common warning signs without visiting the link.">افحص اسم النطاق وبروتوكول الاتصال وبعض المؤشرات الشائعة دون زيارة الرابط.</p>
+        <form id="link-form">
+          <label for="link-input" data-en="Suspicious URL (or domain)">الرابط المشبوه (أو النطاق)</label>
+          <input id="link-input" type="text" dir="ltr" spellcheck="false" autocomplete="off" maxlength="2048" placeholder="https://example.invalid/verify" required>
+          <div class="form-actions"><button class="primary" data-en="Inspect link">افحص الرابط</button><button class="quiet" type="button" data-example="link" data-en="Try example">جرّب مثال</button></div>
+        </form>
+        <div class="result" id="link-result" aria-live="polite" hidden></div>
+      </article>
+      <article class="tool" id="message-tool">
+        <span class="tool-icon" aria-hidden="true">✉</span>
+        <h3 data-en="Message inspector">فحص الرسائل</h3>
+        <p data-en="Identify warning phrases in Arabic or English messages, including urgency and requests for secrets.">اكتشف العبارات المثيرة للشك بالعربي أو الإنجليزي، مثل الاستعجال وطلب الرموز السرية.</p>
+        <form id="message-form">
+          <label for="message-input" data-en="Message text — remove personal details">نص الرسالة — احذف المعلومات الشخصية</label>
+          <textarea id="message-input" dir="auto" rows="3" autocomplete="off" maxlength="4000" placeholder="..." required></textarea>
+          <div class="form-actions"><button class="primary" data-en="Inspect message">افحص الرسالة</button><button class="quiet" type="button" data-example="message" data-en="Try example">جرّب مثال</button></div>
+        </form>
+        <div class="result" id="message-result" aria-live="polite" hidden></div>
+      </article>
+      <article class="tool" id="password-tool">
+        <span class="tool-icon" aria-hidden="true">⌘</span>
+        <h3 data-en="Password practice">التدرّب على كلمات المرور</h3>
+        <p data-en="Test a made-up example or generate a random practice password. Never enter a real password.">اختبر مثالًا افتراضيًا أو ولّد كلمة تدريب عشوائية. لا تدخل كلمة مرور حقيقية.</p>
+        <form id="password-form">
+          <label for="password-input" data-en="Practice password only">مثال تدريبي فقط</label>
+          <input id="password-input" dir="ltr" type="password" spellcheck="false" autocomplete="off" maxlength="256" required>
+          <div class="form-actions"><button class="primary" data-en="Check example">افحص المثال</button><button class="quiet" id="generate" type="button" data-en="Generate example">ولّد مثالًا</button></div>
+          <label class="check"><input type="checkbox" id="show-password"><span data-en="Show example">عرض المثال</span></label>
+        </form>
+        <div class="result" id="password-result" aria-live="polite" hidden></div>
+      </article>
+    </div>
+    <p class="notice" data-en="Do not enter real passwords, verification codes or personal information. Results are heuristic and can miss malicious content or flag normal content.">لا تدخل كلمات مرور حقيقية أو رموز تحقق أو معلومات شخصية. النتائج تقديرية وقد لا تكتشف محتوى ضارًا أو قد تشير إلى محتوى طبيعي.</p>
+  </section>
+  <section id="learn" class="section">
+    <div class="section-head"><div><p class="eyebrow" data-en="LEARN & PRACTICE">تعلّم وطبّق</p><h2 data-en="Build safer digital habits">ابنِ عادات رقمية آمنة</h2></div><p data-en="Short lessons based on official cybersecurity guidance.">دروس مختصرة مبنية على إرشادات رسمية.</p></div>
+    <div class="lessons" id="lessons"></div>
+    <div class="quiz">
+      <div><p class="eyebrow" data-en="KNOWLEDGE CHECK">اختبر معلوماتك</p><h2 data-en="Can you spot a scam?">هل تتعرف على الاحتيال؟</h2><p data-en="Six interactive scenarios with explanations.">ستة سيناريوهات تفاعلية مع تفسير الإجابات.</p></div>
+      <div class="quiz-content" id="quiz" aria-live="polite"></div>
+    </div>
+  </section>
+  <section id="response" class="section">
+    <div class="section-head"><div><p class="eyebrow" data-en="INCIDENT RESPONSE">الاستجابة للحوادث</p><h2 data-en="What should I do now?">وش تسوي إذا تعرضت للاحتيال؟</h2></div><p data-en="Choose a situation to see practical next steps.">اختر الحالة لتظهر لك خطوات عملية.</p></div>
+    <div class="response-layout"><div class="incidents" id="incidents"></div><article class="report"><span class="tool-icon" aria-hidden="true">!</span><h3 data-en="Report in Saudi Arabia">الإبلاغ في السعودية</h3><p data-en="Use the official National Platform's cybercrime reporting service. For financial incidents, contact your bank immediately through its official channels.">استخدم خدمة بلاغات الجرائم المعلوماتية في المنصة الوطنية. في حال احتيال مالي، تواصل فورًا مع البنك عبر قنواته الرسمية.</p><a class="secondary" href="https://my.gov.sa/.well-known/services/398352" target="_blank" rel="noopener noreferrer" data-en="Official reporting service ↗">خدمة الإبلاغ الرسمية ↗</a></article></div>
+  </section>
+  <section class="section sources">
+    <h2 data-en="Trusted sources">مصادر موثوقة</h2>
+    <p data-en="Independent community project, not affiliated with these organizations or an official reporting authority.">مشروع مجتمعي مستقل، غير تابع لهذه الجهات، وليس جهة رسمية للإبلاغ.</p>
+    <ul>
+      <li><a href="https://nca.gov.sa/ar/cyber-awareness/" target="_blank" rel="noopener noreferrer" data-en="Saudi National Cybersecurity Authority – Cyber awareness">الهيئة الوطنية للأمن السيبراني – التوعية السيبرانية</a></li>
+      <li><a href="https://nca.gov.sa/ar/news/aamn-news/" target="_blank" rel="noopener noreferrer" data-en="NCA – Stay safe awareness campaign">الهيئة الوطنية للأمن السيبراني – حملة خلك آمن</a></li>
+      <li><a href="https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf" target="_blank" rel="noopener noreferrer" data-en="CISA – Secure Our World">CISA – إرشادات الحماية على الإنترنت</a></li>
+      <li><a href="https://my.gov.sa/.well-known/services/398352" target="_blank" rel="noopener noreferrer" data-en="Saudi National Platform – Cybercrime reporting">المنصة الوطنية – بلاغات الجرائم المعلوماتية</a></li>
+    </ul>
+  </section>
+</main>
+<footer><div><a class="brand" href="#main"><span class="mark" aria-hidden="true">✓</span><span dir="ltr">CyberShield SA</span></a><p data-en="Free and open source · MIT License · v0.1.0">مجاني ومفتوح المصدر · MIT · الإصدار 0.1.0</p></div><a href="https://github.com/P0wnedByFaisal/cybershield-sa" target="_blank" rel="noopener noreferrer" data-en="Source code on GitHub ↗">الكود على GitHub ↗</a></footer>
+<noscript>تحتاج الأدوات إلى JavaScript. The interactive tools require JavaScript.</noscript>
+</body></html>
